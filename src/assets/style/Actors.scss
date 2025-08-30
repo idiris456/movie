@@ -1,0 +1,25 @@
+#actors {
+  margin: 40px 0;
+  .actors {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+    overflow-x: scroll;
+    &--card {
+      display: flex;
+      align-self: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      width: 270;
+      height: 370px;
+      img {
+        width: 270px;
+        height: 310px;
+        border-radius: 25px 25px 0 0;
+        object-fit: contain;
+      }
+    }
+  }
+}

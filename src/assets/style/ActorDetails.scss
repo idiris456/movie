@@ -1,0 +1,35 @@
+#actorDetails {
+  padding: 30px 0;
+  .actorDetails {
+    display: flex;
+    align-items: start;
+    gap: 30px;
+
+    &--Photo {
+      img {
+        border-radius: 17px;
+      }
+    }
+    &--biography {
+      h1 {
+        padding-bottom: 25px;
+      }
+      h2 {
+        font-size: larger;
+        padding-bottom: 10px;
+      }
+      h3{
+        padding: 30px 0;
+        font-style: normal;
+        color: rgba(0, 0, 0, 0.736);
+      }
+      p{
+        span{
+          color: rgb(5, 151, 151);
+          padding-left: 10px;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}

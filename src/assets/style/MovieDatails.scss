@@ -1,0 +1,75 @@
+#movieDatails {
+margin-top: 50px;
+  padding-top: 100px;
+  .movieDatails {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    &--left {
+      img {
+        object-fit: contain;
+        border-radius: 20px;
+        width: 300px;
+        height: 100%;
+      }
+    }
+    &--right {
+      h1 {
+        color: white;
+        font-size: 40px;
+        span {
+          color: rgba(255, 255, 255, 0.634);
+        }
+      }
+
+      .iconsTMDB {
+        display: flex;
+        color: white;
+        font-size: 18px;
+        gap: 20px;
+        margin-top: 100px;
+        margin-bottom: 35px;
+        .icon {
+          width: 45px;
+          height: 45px;
+          background-color: rgb(4, 4, 74);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+      h2 {
+        color: rgba(255, 255, 255, 0.701);
+        font-weight: 200;
+        font-style: italic;
+        font-size: 17px;
+        margin-bottom: 10px;
+      }
+      h3 {
+        color: rgba(255, 255, 255, 0.903);
+        font-size: 17px;
+      }
+      h4 {
+        color: rgb(255, 255, 255);
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+      .movieDatails--right__cercle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      p {
+        color: white;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+      h6 {
+        font-size: 20px;
+        color: rgba(255, 255, 255, 0.863);
+        margin-bottom: 20px;
+      }
+    }
+  }
+}
